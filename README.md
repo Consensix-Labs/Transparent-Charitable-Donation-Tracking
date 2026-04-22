@@ -2,8 +2,6 @@
 
 A smart contract protocol for real-time fund accountability in charitable giving.
 
-See `docs/paper.md` for the full research paper.
-
 ## Quick Start
 
 1. Start the [Ethereum Local Testing Starter Pack](https://github.com/Consensix-Labs/Ethereum-Local-Testing-Starter-Pack):
