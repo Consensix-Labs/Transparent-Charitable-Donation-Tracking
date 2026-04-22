@@ -1,0 +1,76 @@
+{
+  "scenarios": {
+    "clean_water": {
+      "description": "Clean Water Initiative - Providing clean drinking water to underserved communities in East Africa through portable filtration units distributed to rural villages.",
+      "goal_eth": "5",
+      "goal_wei": "5000000000000000000",
+      "deadline_offset_seconds": 2592000,
+      "donations": [
+        {
+          "label": "Donor 1",
+          "amount_eth": "2.0",
+          "amount_wei": "2000000000000000000",
+          "message": "For the children"
+        },
+        {
+          "label": "Donor 2",
+          "amount_eth": "1.5",
+          "amount_wei": "1500000000000000000",
+          "message": ""
+        },
+        {
+          "label": "Donor 3",
+          "amount_eth": "2.0",
+          "amount_wei": "2000000000000000000",
+          "message": ""
+        }
+      ],
+      "allocations": [
+        {
+          "label": "Water purification equipment",
+          "amount_eth": "3.5",
+          "amount_wei": "3500000000000000000",
+          "purpose": "Water purification equipment - 50 portable filtration units for distribution to villages in the Rift Valley region. Supplier: WaterTech Supplies Ltd.",
+          "evidence": "Purchase order PO-2026-0417 from WaterTech Supplies Ltd. for 50x PortaFilter-200 units at 0.07 ETH each, total 3.5 ETH. Delivery scheduled within 14 days."
+        },
+        {
+          "label": "Distribution logistics",
+          "amount_eth": "1.5",
+          "amount_wei": "1500000000000000000",
+          "purpose": "Distribution logistics - Transport and installation of filtration units across 12 villages in the Rift Valley region. Contractor: Regional Transport Co.",
+          "evidence": "Logistics contract LC-2026-0089 with Regional Transport Co. covering transport, installation, and basic training for 50 filtration units across 12 villages."
+        }
+      ],
+      "disbursements": [
+        {
+          "label": "WaterTech Supplies",
+          "amount_eth": "3.5",
+          "amount_wei": "3500000000000000000",
+          "allocation_index": 0,
+          "evidence": "Delivery receipt DR-2026-0417 confirming receipt of 50x PortaFilter-200 units at regional warehouse. Signed by warehouse manager. Photos of delivered inventory attached."
+        },
+        {
+          "label": "Regional Transport Co.",
+          "amount_eth": "1.5",
+          "amount_wei": "1500000000000000000",
+          "allocation_index": 1,
+          "evidence": "Transport completion certificate TC-2026-0089 confirming delivery and installation of 50 filtration units across 12 villages. GPS logs and installation photos attached."
+        }
+      ]
+    },
+    "failed_campaign": {
+      "description": "Emergency Shelter Program - Temporary housing for families displaced by flooding in coastal regions.",
+      "goal_eth": "100",
+      "goal_wei": "100000000000000000000",
+      "deadline_offset_seconds": 60,
+      "donations": [
+        {
+          "label": "Donor 1",
+          "amount_eth": "1.0",
+          "amount_wei": "1000000000000000000",
+          "message": ""
+        }
+      ]
+    }
+  }
+}
